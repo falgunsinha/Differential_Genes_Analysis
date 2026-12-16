@@ -1,4 +1,4 @@
-# Differential gene expression analyis
+# Differential gene expression analysis
 
 Perform differential gene expression analysis on RNA-seq data.
 The data set contains 6 RNA-seq samples. Samples 0-2 belong to Condition A and samples 3-5 to Condition B.
